@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@lavish.dev | Web & Mobile Architecture Specialist</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <link rel="stylesheet" href="app.css">
+</head>
+<body class="bg-[#0a0f1d] text-slate-200 font-['Inter'] antialiased selection:bg-emerald-500/30 selection:text-emerald-400 overflow-x-hidden">
+
+    <header id="global-navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-transparent">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-['Space_Grotesk'] text-xl font-bold tracking-tight text-white group">
+                @lavish<span class="text-emerald-500 transition-all duration-300 group-hover:text-emerald-400">.dev</span>
+            </a>
+            
+            <button id="nav-toggle-btn" class="md:hidden flex flex-col gap-1.5 focus:outline-none z-50 cursor-pointer" aria-label="Toggle Navigation Layer">
+                <span class="w-6 h-0.5 bg-slate-200 transition-all duration-300 transform raw-bar-1"></span>
+                <span class="w-6 h-0.5 bg-slate-200 transition-all duration-300 raw-bar-2"></span>
+                <span class="w-6 h-0.5 bg-slate-200 transition-all duration-300 transform raw-bar-3"></span>
+            </button>
+
+            <nav id="nav-overlay-menu" class="fixed md:static inset-0 top-0 left-full md:left-auto w-full md:w-auto h-screen md:h-auto bg-[#0a0f1d]/95 md:bg-transparent backdrop-blur-xl md:backdrop-blur-none flex flex-col md:flex-row items-center justify-center gap-8 md:gap-10 transition-all duration-500 z-40">
+                <ul class="flex flex-col md:flex-row items-center gap-8 md:gap-10 text-center font-['Space_Grotesk'] font-medium text-lg md:text-sm tracking-wide text-slate-400">
+                    <li><a href="#hero" class="nav-anchor transition-colors hover:text-white">Overview</a></li>
+                    <li><a href="#expertise" class="nav-anchor transition-colors hover:text-white">Core Capabilities</a></li>
+                    <li><a href="#projects" class="nav-anchor transition-colors hover:text-white">Selected Works</a></li>
+                    <li><a href="#metrics" class="nav-anchor transition-colors hover:text-white">Credibility</a></li>
+                    <li><a href="#contact" class="nav-anchor transition-colors hover:text-white">Collaboration</a></li>
+                </ul>
+                <a href="assets/your-cv.pdf" download="Lavish_Dev_CV.pdf" class="font-['Space_Grotesk'] text-sm font-semibold px-5 py-2.5 rounded border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500 hover:text-black transition-all duration-300 text-center">
+                    Download CV
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+        <section id="hero" class="min-h-screen flex items-center justify-center pt-24 pb-16 relative overflow-hidden">
+            <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-emerald-500/5 rounded-full blur-[120px] pointer-events-none"></div>
+            <div class="max-w-5xl mx-auto px-6 text-center relative z-20">
+                <span data-aos="fade-up" data-aos-delay="100" class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-500/20 bg-emerald-500/5 text-emerald-400 text-xs font-medium tracking-widest uppercase mb-6">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> @lavish.dev // System Online
+                </span>
+                <h1 data-aos="fade-up" data-aos-delay="200" class="font-['Space_Grotesk'] text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.1]">
+                    Building Seamless <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Web & Mobile</span> Experiences
+                </h1>
+                <p data-aos="fade-up" data-aos-delay="300" class="text-slate-400 text-base sm:text-xl max-w-2xl mx-auto mb-10 leading-relaxed font-light">
+                    Specialized engineering across advanced responsive web interfaces and performant native mobile applications utilizing React.js and React Native systems.
+                </p>
+                <div data-aos="fade-up" data-aos-delay="400" class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#projects" class="w-full sm:w-auto font-['Space_Grotesk'] text-sm font-semibold px-8 py-4 rounded bg-emerald-500 text-black hover:bg-emerald-400 transition-all duration-300 transform hover:-translate-y-0.5 shadow-lg shadow-emerald-500/10 text-center">
+                        View Ecosystem Works
+                    </a>
+                    <a href="#contact" class="w-full sm:w-auto font-['Space_Grotesk'] text-sm font-semibold px-8 py-4 rounded border border-slate-700 bg-slate-800/40 text-slate-200 hover:bg-slate-800 hover:text-white transition-all duration-300 text-center">
+                        Let's Talk Integration
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="expertise" class="py-24 border-t border-slate-900 bg-[#080c18]/50">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-16 max-w-xl">
+                    <h2 data-aos="fade-up" class="font-['Space_Grotesk'] text-2xl sm:text-4xl font-bold text-white mb-4">Core Capability Frameworks</h2>
+                    <p data-aos="fade-up" data-aos-delay="100" class="text-slate-400 font-light">Engineered to deploy structured code logic that preserves UX layout intent across multi-surface systems.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div data-aos="fade-up" data-aos-delay="200" class="p-8 rounded-xl border border-slate-800/60 bg-[#0c1326]/40 backdrop-blur-sm flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400 font-bold mb-6 border border-cyan-500/20 font-['Space_Grotesk']">
+                                iOS
+                            </div>
+                            <h3 class="font-['Space_Grotesk'] text-xl font-bold text-white mb-3">Mobile Systems Engine</h3>
+                            <p class="text-slate-400 text-sm mb-8 leading-relaxed font-light">Cross-platform development architectures specialized in low-overhead execution cycles, bridge performance optimizations, and unified state consistency configurations.</p>
+                        </div>
+                        <div class="grid grid-cols-2 gap-3">
+                            <a href="#projects" class="p-3 rounded border border-slate-800 bg-[#0a0f1d]/60 text-xs font-medium font-['Space_Grotesk'] text-slate-300 hover:border-cyan-400/30 transition-colors block text-center">React Native API</a>
+                            <a href="#projects" class="p-3 rounded border border-slate-800 bg-[#0a0f1d]/60 text-xs font-medium font-['Space_Grotesk'] text-slate-300 hover:border-cyan-400/30 transition-colors block text-center">Native Modules Bridge</a>
+                            <a href="#projects" class="p-3 rounded border border-slate-800 bg-[#0a0f1d]/60 text-xs font-medium font-['Space_Grotesk'] text-slate-300 hover:border-cyan-400/30 transition-colors block text-center">Async Storage Layers</a>
+                            <a href="#projects" class="p-3 rounded border border-slate-800 bg-[#0a0f1d]/60 text-xs font-medium font-['Space_Grotesk'] text-slate-300 hover:border-cyan-400/30 transition-colors block text-center">Expo Ecosystem</a>
+                        </div>
+                    </div>
+
+                    <div data-aos="fade-up" data-aos-delay="300" class="p-8 rounded-xl border border-slate-800/60 bg-[#0c1326]/40 backdrop-blur-sm flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 font-bold mb-6 border border-emerald-500/20 font-['Space_Grotesk']">
+                                DOM
+                            </div>
+                            <h3 class="font-['Space_Grotesk'] text-xl font-bold text-white mb-3">Web Core Engineering</h3>
+                            <p class="text-slate-400 text-sm mb-8 leading-relaxed font-light">Production-ready structural design patterns built using highly optimized modular systems, component state orchestration matrices, and advanced responsive styling systems.</p>
+                        </div>
+                        <div class="grid grid-cols-2 gap-3">
+                            <a href="#projects" class="p-3 rounded border border-slate-800 bg-[#0a0f1d]/60 text-xs font-medium font-['Space_Grotesk'] text-slate-300 hover:border-emerald-400/30 transition-colors block text-center">React.js Context API</a>
+                            <a href="#projects" class="p-3 rounded border border-slate-800 bg-[#0a0f1d]/60 text-xs font-medium font-['Space_Grotesk'] text-slate-300 hover:border-emerald-400/30 transition-colors block text-center">JavaScript ES6+ Core</a>
+                            <a href="#projects" class="p-3 rounded border border-slate-800 bg-[#0a0f1d]/60 text-xs font-medium font-['Space_Grotesk'] text-slate-300 hover:border-emerald-400/30 transition-colors block text-center">Tailwind Utility Engine</a>
+                            <a href="#projects" class="p-3 rounded border border-slate-800 bg-[#0a0f1d]/60 text-xs font-medium font-['Space_Grotesk'] text-slate-300 hover:border-emerald-400/30 transition-colors block text-center">HTML5 Semantics</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-16 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                    <div class="max-w-xl">
+                        <h2 data-aos="fade-up" class="font-['Space_Grotesk'] text-2xl sm:text-4xl font-bold text-white mb-4">System Deployments Portfolio</h2>
+                        <p data-aos="fade-up" data-aos-delay="100" class="text-slate-400 font-light">Production deployments engineered for extreme fidelity and fluid asset response scales.</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <article data-aos="fade-up" data-aos-delay="100" class="group rounded-xl border border-slate-800/80 bg-[#0c1326]/30 overflow-hidden hover:border-slate-700 transition-all duration-300 flex flex-col justify-between h-full">
+                        <div>
+                            <div class="h-48 bg-slate-900/80 relative overflow-hidden flex items-center justify-center border-b border-slate-900">
+                                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Inventory Management System Showcase Layout" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-bold font-['Space_Grotesk'] uppercase border border-emerald-500/10">React.js</span>
+                                    <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-400 text-[10px] font-bold font-['Space_Grotesk'] uppercase">Tailwind CSS</span>
+                                </div>
+                                <h3 class="font-['Space_Grotesk'] text-lg font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">Inventory Management System</h3>
+                                <p class="text-slate-400 text-xs leading-relaxed font-light">Advanced real-time stock control portal featuring granular item tracking matrices, rapid stock notification protocols, and integrated procurement flow architectures.</p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 flex gap-4 text-xs font-['Space_Grotesk'] font-semibold">
+                            <a href="#" class="text-white hover:text-emerald-400 transition-colors">View Deployment &rarr;</a>
+                            <a href="#" class="text-slate-500 hover:text-slate-300 transition-colors">Repository</a>
+                        </div>
+                    </article>
+
+                    <article data-aos="fade-up" data-aos-delay="200" class="group rounded-xl border border-slate-800/80 bg-[#0c1326]/30 overflow-hidden hover:border-slate-700 transition-all duration-300 flex flex-col justify-between h-full">
+                        <div>
+                            <div class="h-48 bg-slate-900/80 relative overflow-hidden flex items-center justify-center border-b border-slate-900">
+                                <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80" alt="Expenses Tracker UI Panel Showcase Layout" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="px-2 py-0.5 rounded bg-cyan-500/10 text-cyan-400 text-[10px] font-bold font-['Space_Grotesk'] uppercase border border-cyan-500/10">React Native</span>
+                                    <span class="px-2 py-0.5 rounded bg-teal-500/10 text-teal-400 text-[10px] font-bold font-['Space_Grotesk'] uppercase border border-teal-500/10">Async Storage</span>
+                                </div>
+                                <h3 class="font-['Space_Grotesk'] text-lg font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">Cross-Platform Expenses Tracker</h3>
+                                <p class="text-slate-400 text-xs leading-relaxed font-light">High-fidelity cross-platform expense application utilizing highly optimized context states, data visualization graphs, and localized structural data caching mechanisms.</p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 flex gap-4 text-xs font-['Space_Grotesk'] font-semibold">
+                            <a href="#" class="text-white hover:text-emerald-400 transition-colors">View App Shell &rarr;</a>
+                            <a href="#" class="text-slate-500 hover:text-slate-300 transition-colors">Repository</a>
+                        </div>
+                    </article>
+
+                    <article data-aos="fade-up" data-aos-delay="300" class="group rounded-xl border border-slate-800/80 bg-[#0c1326]/30 overflow-hidden hover:border-slate-700 transition-all duration-300 flex flex-col justify-between h-full">
+                        <div>
+                            <div class="h-48 bg-slate-900/80 relative overflow-hidden flex items-center justify-center border-b border-slate-900">
+                                <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=800&q=80" alt="Student Management System Admin Portal Layout" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            </div>
+                            <div class="p-6">
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] font-bold font-['Space_Grotesk'] uppercase border border-emerald-500/10">React.js</span>
+                                    <span class="px-2 py-0.5 rounded bg-purple-500/10 text-purple-400 text-[10px] font-bold font-['Space_Grotesk'] uppercase border border-purple-500/10">ES6 Hook Grid</span>
+                                </div>
+                                <h3 class="font-['Space_Grotesk'] text-lg font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">Student Management System</h3>
+                                <p class="text-slate-400 text-xs leading-relaxed font-light">Administrative orchestration engine developed with modular component matrices to cleanly view, search, modify, and track global institutional record metrics.</p>
+                            </div>
+                        </div>
+                        <div class="p-6 pt-0 flex gap-4 text-xs font-['Space_Grotesk'] font-semibold">
+                            <a href="#" class="text-white hover:text-emerald-400 transition-colors">View Dashboard &rarr;</a>
+                            <a href="#" class="text-slate-500 hover:text-slate-300 transition-colors">Repository</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="metrics" class="py-20 bg-[#080c18]/30 border-y border-slate-900">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div data-aos="fade-up" data-aos-delay="100">
+                        <span class="block font-['Space_Grotesk'] text-3xl sm:text-4xl font-bold text-emerald-400 mb-2">100%</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-widest font-medium font-['Space_Grotesk']">Vanilla CSS Frameworks Control</span>
+                    </div>
+                    <div data-aos="fade-up" data-aos-delay="200">
+                        <span class="block font-['Space_Grotesk'] text-3xl sm:text-4xl font-bold text-white mb-2">&lt;16ms</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-widest font-medium font-['Space_Grotesk']">Mobile Interface Bridge Latency</span>
+                    </div>
+                    <div data-aos="fade-up" data-aos-delay="300">
+                        <span class="block font-['Space_Grotesk'] text-3xl sm:text-4xl font-bold text-white mb-2">Clean</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-widest font-medium font-['Space_Grotesk']">Component State Modularity</span>
+                    </div>
+                    <div data-aos="fade-up" data-aos-delay="400">
+                        <span class="block font-['Space_Grotesk'] text-3xl sm:text-4xl font-bold text-emerald-400 mb-2">Verified</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-widest font-medium font-['Space_Grotesk']">Version Systems Control</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-24 max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-5 gap-16 items-start">
+                <div class="lg:col-span-2">
+                    <h2 data-aos="fade-up" class="font-['Space_Grotesk'] text-2xl sm:text-4xl font-bold text-white mb-4">Let's Discuss Custom System Integration</h2>
+                    <p data-aos="fade-up" data-aos-delay="100" class="text-slate-400 font-light mb-8 leading-relaxed">
+                        Whether you need a performance-driven application built using React Native or an interactive workspace console deployed to the web via React.js, I look forward to working together.
+                    </p>
+                    <div data-aos="fade-up" data-aos-delay="200" class="text-sm font-['Space_Grotesk'] text-slate-400 flex flex-col gap-3">
+                        <p>Direct Connection: <span class="text-white font-medium">engineering@lavish.dev</span></p>
+                        <p>Developer Identity System: <span class="text-emerald-400 underline cursor-pointer">GitHub Pipeline</span></p>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="200" class="lg:col-span-3 p-8 sm:p-10 rounded-xl border border-slate-800 bg-[#0c1326]/20 backdrop-blur-sm">
+                    <form id="portfolio-contact-form" action="mailto:engineering@lavish.dev" method="GET" enctype="text/plain" class="flex flex-col gap-6">
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <div class="flex flex-col gap-2">
+                                <label for="user-name" class="text-xs font-semibold font-['Space_Grotesk'] uppercase text-slate-400">Identity Name</label>
+                                <input type="text" name="subject" id="user-name" required placeholder="Alex Mercer" class="w-full px-4 py-3 bg-[#0a0f1d] border border-slate-800 rounded text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500 transition-colors text-sm">
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label for="user-email" class="text-xs font-semibold font-['Space_Grotesk'] uppercase text-slate-400">Communication Node</label>
+                                <input type="email" id="user-email" required placeholder="alex@mercer.tech" class="w-full px-4 py-3 bg-[#0a0f1d] border border-slate-800 rounded text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500 transition-colors text-sm">
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label for="project-brief" class="text-xs font-semibold font-['Space_Grotesk'] uppercase text-slate-400">Project Strategy Specification</label>
+                            <textarea id="project-brief" name="body" required rows="5" placeholder="Outline technical execution parameters or application functional scope parameters..." class="w-full px-4 py-3 bg-[#0a0f1d] border border-slate-800 rounded text-slate-200 placeholder-slate-600 focus:outline-none focus:border-emerald-500 transition-colors text-sm resize-none"></textarea>
+                        </div>
+                        <a id="submit-form-anchor" href="" class="w-full font-['Space_Grotesk'] text-sm font-semibold py-4 rounded bg-emerald-500 text-black hover:bg-emerald-400 transition-all duration-300 text-center block cursor-pointer">
+                            Transmit Project Packet
+                        </a>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 border-t border-slate-900 bg-[#060a14]">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 font-['Space_Grotesk']">
+            <p>&copy; 2026 @lavish.dev Portfolio. Core Systems Cleared.</p>
+            <p>Built with Pure Vanilla Mechanics via Tailwind Structural Layout Layer.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
